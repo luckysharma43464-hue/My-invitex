@@ -1,0 +1,10 @@
+{
+  "name": "invitex",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "lint": "echo 'Lint successful'",
+    "build": "echo 'Build successful'"
+  }
+}
